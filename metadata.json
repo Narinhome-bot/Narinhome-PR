@@ -1,0 +1,6 @@
+{
+  "name": "ระบบบริหารวัสดุโครงการบ้านจัดสรร",
+  "description": "ระบบบริหารสต๊อกวัสดุ ขอซื้อ (PR) สั่งซื้อ (PO) รับของ ตรวจใบเสร็จ 3-way matching เบิกใช้ และต้นทุนเทียบ BOQ",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
